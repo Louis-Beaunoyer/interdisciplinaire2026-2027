@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <title>Draw.io Diagram</title>
   <!-- Load the official draw.io viewer -->
-  <script type="text/javascript" src="https://diagrams.net"></script>
+ <!-- RIGHT: Loads the actual draw.io viewer library -->
+<script type="text/javascript" src="https://viewer.diagrams.net/js/viewer-static.min.js"></script>
 </head>
 <body>
 
@@ -43,7 +44,7 @@
     }
 
     // Load the .drawio file from the same repo
-    loadDiagram('./diagram.drawio');
+    loadDiagram('./circuit.drawio');
   </script>
 
 </body>
