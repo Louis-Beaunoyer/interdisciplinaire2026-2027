@@ -1,11 +1,50 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  
+  <meta charset="UTF-8">
+  <title>Draw.io Diagram</title>
+  <!-- Load the official draw.io viewer -->
+  <script type="text/javascript" src="https://diagrams.net"></script>
 </head>
 <body>
-<!-- draw.io diagram -->
-<!-- draw.io diagram -->
-<div class="mxgraph" style="max-width:100%;border:1px solid transparent;" data-mxgraph="{&quot;highlight&quot;:&quot;#0000ff&quot;,&quot;nav&quot;:true,&quot;resize&quot;:true,&quot;dark-mode&quot;:&quot;auto&quot;,&quot;toolbar&quot;:&quot;zoom layers tags lightbox&quot;,&quot;edit&quot;:&quot;_blank&quot;,&quot;url&quot;:&quot;https://raw.githubusercontent.com/Louis-Beaunoyer/interdisciplinaire2026-2027/main/circuit.drawio&quot;}"></div>
-<script type="text/javascript" src="https://viewer.diagrams.net/embed2.js?&fetch=https%3A%2F%2Fraw.githubusercontent.com%2FLouis-Beaunoyer%2Finterdisciplinaire2026-2027%2Fmain%2Fcircuit.drawio"></script>
+
+  <div id="diagram-container"></div>
+
+  <script>
+    async function loadDiagram(filePath) {
+      try {
+        const response = await fetch(filePath);
+        if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+        const xml = await response.text();
+
+        // Configure viewer options
+        const graphData = {
+          highlight: '#0000ff',
+          nav: true,
+          resize: true,
+          toolbar: 'zoom layers lightbox',
+          xml: xml
+        };
+
+        // Create the mxgraph div and trigger rendering
+        const div = document.createElement('div');
+        div.className = 'mxgraph';
+        div.style.maxWidth = '100%';
+        div.setAttribute('data-mxgraph', JSON.stringify(graphData));
+
+        const container = document.getElementById('diagram-container');
+        container.innerHTML = '';
+        container.appendChild(div);
+
+        window.GraphViewer.processElements();
+      } catch (err) {
+        console.error('Failed to load .drawio file:', err);
+      }
+    }
+
+    // Load the .drawio file from the same repo
+    loadDiagram('./diagram.drawio');
+  </script>
 
 </body>
+</html>
