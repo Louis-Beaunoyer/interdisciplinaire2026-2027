@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="CkrK3RfLzFBAvZcMvKp3">
-    <mxGraphModel dx="2175" dy="-651" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2807" dy="-295" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -94,14 +94,13 @@
             <mxPoint x="-692" y="1293.5900000000001" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="IpUxCTXKacS14KpdEiJc-3" edge="1" parent="1" source="IpUxCTXKacS14KpdEiJc-10" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;strokeColor=#FF0000;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.2598" as="geometry">
+        <mxCell id="IpUxCTXKacS14KpdEiJc-3" edge="1" parent="1" source="pOAE1TQn7qbL0gWoeEqN-12" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;strokeWidth=3;strokeColor=#FF0000;exitX=0.994;exitY=0.452;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1759" as="geometry">
             <Array as="points">
-              <mxPoint x="-439" y="1557" />
-              <mxPoint x="-923.4" y="1557" />
+              <mxPoint x="-923.4" y="1557.6" />
               <mxPoint x="-923.4" y="1320.4" />
             </Array>
-            <mxPoint x="-525.71" y="1560.43" as="sourcePoint" />
+            <mxPoint x="-439" y="1556" as="sourcePoint" />
             <mxPoint x="-861.14" y="1320.43" as="targetPoint" />
           </mxGeometry>
         </mxCell>
@@ -110,9 +109,6 @@
             <mxPoint x="-517.71" y="1323.29" as="sourcePoint" />
             <mxPoint x="-689.14" y="1323.29" as="targetPoint" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="IpUxCTXKacS14KpdEiJc-10" parent="1" style="shape=mxgraph.basic.polygon;polyCoords=[[1,1],[0,0.78947],[1,0.63158],[0,0.42105],[1,0.26316],[0,0]];polyCurves=[[],[],[],[],[]];polyline=1;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="233" width="80" x="-519" y="1323" as="geometry" />
         </mxCell>
         <mxCell id="IpUxCTXKacS14KpdEiJc-11" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=5;edgeStyle=orthogonalEdgeStyle;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -167,6 +163,9 @@
         </mxCell>
         <mxCell id="pOAE1TQn7qbL0gWoeEqN-9" parent="1" style="html=1;shape=mxgraph.electrical.electro-mechanical.singleSwitch;aspect=fixed;elSwitchState=off;" value="" vertex="1">
           <mxGeometry height="22" width="82.5" x="-180" y="1990" as="geometry" />
+        </mxCell>
+        <mxCell id="pOAE1TQn7qbL0gWoeEqN-12" parent="1" style="pointerEvents=1;verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=mxgraph.electrical.resistors.resistor_1;labelPerimeter=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="46.8" width="234" x="-637.6" y="1418.6" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
